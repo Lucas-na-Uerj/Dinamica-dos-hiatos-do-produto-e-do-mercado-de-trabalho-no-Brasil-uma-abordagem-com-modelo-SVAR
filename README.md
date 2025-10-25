@@ -1,0 +1,1 @@
+# Dinamica-dos-hiatos-do-produto-e-do-mercado-de-trabalho-no-Brasil-uma-abordagem-com-modelo-SVAR
